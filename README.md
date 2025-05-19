@@ -1,6 +1,6 @@
-# ✅Astar-SocialFi (prototype)
+# afxtools
 
-[Repository](https://github.com/unchain-tech/ASTAR-SocialFi)
+[Repository](https://github.com/unchain-tech/afxtools)
 
 ## Instructions
 
@@ -12,7 +12,7 @@ yarn install
 
 2. Contract deployment
 
-[Astar-SocialFi の教材](https://github.com/unchain-tech/UNCHAIN-Projects/tree/main/docs/ASTAR-SocialFi/ja/) の section0-Lesson2 の `polkadot.js` の説明箇所を参考にコントラクトのデプロイを行います。
+[afxtools の教材](https://github.com/unchain-tech/UNCHAIN-Projects/tree/main/docs/afxtools/ja/) の section0-Lesson2 の `polkadot.js` の説明箇所を参考にコントラクトのデプロイを行います。
 
 デプロイ時はコントラクトのアドレスを控えておいてください。
 
