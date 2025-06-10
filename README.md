@@ -1,4 +1,4 @@
-# palmkong
+# etc
 
 [Repository](https://github.com/unchain-tech/afxtools)
 
