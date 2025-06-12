@@ -1,4 +1,4 @@
-# etc
+# LINEPay
 
 [Repository](https://github.com/unchain-tech/afxtools)
 
