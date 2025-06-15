@@ -1,4 +1,4 @@
-# LINEPay
+# CollectionFT
 
 [Repository](https://github.com/unchain-tech/afxtools)
 
