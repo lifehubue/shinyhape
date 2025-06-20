@@ -1,4 +1,4 @@
-# CollectionFT
+# legendarybot
 
 [Repository](https://github.com/unchain-tech/afxtools)
 
