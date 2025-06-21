@@ -1,4 +1,4 @@
-# legendarybot
+# Adafruit_BME280
 
 [Repository](https://github.com/unchain-tech/afxtools)
 
