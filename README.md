@@ -1,4 +1,4 @@
-# Adafruit_BME280
+# Radiko
 
 [Repository](https://github.com/unchain-tech/afxtools)
 
