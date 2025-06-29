@@ -1,4 +1,4 @@
-# Radiko
+# shinyhape
 
 [Repository](https://github.com/unchain-tech/afxtools)
 
